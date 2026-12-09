@@ -1,0 +1,8 @@
+{
+    "description": "Phase 5 fair classical baseline (CC1): logistic regression or a tanh MLP on 6 site-averaged few-body expectation values of the same cluster-model ground states, same train/validation/test points as the QCNN at equal seed. Default: MLP h=7 (81 parameters, QCNN n<=8 has 75), n=8, N=10. Logistic: --classifier logistic --learning-rate 0.05. l2 is selected by sweep T0 (LOG.md, Phase 5 Comparison Plan).",
+    "experiment": {"name": "observable_baseline"},
+    "data": {"n_qubits": 8, "n_train": 10, "n_test": 1000},
+    "model": {"backend": "classical", "classifier": "mlp", "hidden": 7, "l2": 0.001},
+    "training": {"optimizer": "adam", "iterations": 1000, "learning_rate": 0.01},
+    "evaluation": {"feature_estimation": "exact", "feature_shots": 8192}
+}

@@ -1,0 +1,8 @@
+{
+    "description": "Phase 4 photonic compiling analog (not the paper's experiment): learn a 4..16-mode teacher interferometer (MZI mesh + phase column, phases from target_seed) from N two-photon state pairs; student initialized at Gaussian distance epsilon = 0.1 per phase from the teacher (analog of the paper's near-solution protocol, Fig. 4 and our substitute Fig. 3a). Vary --n-modes, --n-train, --train-distribution {fock_basis, haar}, seeds. Test: 20 Haar two-photon states.",
+    "experiment": {"name": "photonic_compile"},
+    "data": {"n_modes": 4, "n_photons": 2, "n_train": 2, "train_distribution": "haar", "n_test": 20, "test_seed": 2002, "target_seed": 7},
+    "model": {"backend": "merlin", "initialization": "near_teacher", "perturbation_epsilon": 0.1},
+    "training": {"optimizer": "adam", "learning_rate": 0.01, "max_iterations": 3000, "train_objective_tolerance": 1e-11, "record_every": 50},
+    "evaluation": {"success_frobenius_threshold": 1e-5}
+}

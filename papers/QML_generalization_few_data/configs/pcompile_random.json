@@ -1,0 +1,8 @@
+{
+    "description": "Phase 4 photonic compiling analog, random-initialization control (paper Fig. 3a protocol): student phases uniform in [0, 2 pi). Documented negative: MZI-mesh training does not fit the teacher from random phases (LOG.md Phase 4 probes).",
+    "experiment": {"name": "photonic_compile"},
+    "data": {"n_modes": 4, "n_photons": 2, "n_train": 10, "train_distribution": "fock_basis", "n_test": 20, "test_seed": 2002, "target_seed": 7},
+    "model": {"backend": "merlin", "initialization": "random"},
+    "training": {"optimizer": "adam", "learning_rate": 0.05, "max_iterations": 3000, "train_objective_tolerance": 1e-11, "record_every": 50},
+    "evaluation": {"success_frobenius_threshold": 1e-5}
+}

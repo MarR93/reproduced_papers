@@ -1,0 +1,31 @@
+{
+    "description": "E4 / paper Fig. 3a: QFT compiling, n in 3..9 via --n-qubits, N via --n-train, training distribution computational_basis or haar via --train-distribution, 8 repetitions as seeds 0-7. Fixed QFT-layout ansatz with random Haar gate initialization and qFactor-style sweeps (substitute for VAns) on the phase-sensitive summed-overlap objective (paper ref. qfactornote; ambiguity A1 in LOG.md). Success: phase-optimal ||U - V||_F^2 < 1e-5. Restarts raised to 16 in Phase 3 (per-restart success about 3/16 at n=3, 0/16 at n=4 in the Phase 3 probe; LOG.md).",
+    "experiment": {
+        "name": "compile"
+    },
+    "data": {
+        "n_qubits": 5,
+        "n_train": 8,
+        "n_test": 20,
+        "train_distribution": "computational_basis",
+        "test_distribution": "haar",
+        "test_seed": 2002
+    },
+    "model": {
+        "layout": "qft",
+        "initialization": "random",
+        "perturbation_epsilon": null
+    },
+    "training": {
+        "optimizer": "qfactor",
+        "objective": "phase_sensitive",
+        "record_every": 10,
+        "max_iterations": 2000,
+        "restarts": 16,
+        "train_objective_tolerance": 1e-08
+    },
+    "evaluation": {
+        "frobenius_max_qubits": 10,
+        "success_frobenius_threshold": 1e-05
+    }
+}

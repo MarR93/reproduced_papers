@@ -1,0 +1,5 @@
+{
+    "description": "E1s (minimal central experiment): QCNN phase recognition at n=8. Sweep n_train over {5, 10, 30} and seeds 0-4 with --n-train/--seed. 1000 uniform test points (Gil-Fuster et al. use 1000 at n=8). Optimizer Adam on exact loss (deviation from SPSA; see LOG.md).",
+    "data": {"n_qubits": 8, "n_train": 10, "n_test": 1000},
+    "training": {"optimizer": "adam", "iterations": 500, "checkpoint_every": 25, "learning_rate": 0.03, "micro_batch": 32}
+}

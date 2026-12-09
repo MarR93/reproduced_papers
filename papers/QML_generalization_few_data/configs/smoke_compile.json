@@ -1,0 +1,15 @@
+{
+    "description": "Smoke run: QFT compiling at n=3 from 4 Haar-random training states with qFactor sweeps. Not a scientific result.",
+    "experiment": {"name": "compile"},
+    "data": {
+        "n_qubits": 3,
+        "n_train": 4,
+        "n_test": 8,
+        "train_distribution": "haar",
+        "test_distribution": "haar",
+        "test_seed": 2002
+    },
+    "model": {"layout": "qft", "initialization": "random", "perturbation_epsilon": null},
+    "training": {"optimizer": "qfactor", "objective": "phase_sensitive", "record_every": 1, "max_iterations": 20, "restarts": 2, "train_objective_tolerance": 1e-10},
+    "evaluation": {"frobenius_max_qubits": 10, "success_frobenius_threshold": 1e-5}
+}

@@ -1,0 +1,11 @@
+{
+    "description": "Optimizer control for E1s: SPSA (paper's optimizer family) on the exact loss at n=8. Standard Spall gains; shot-frugal schedule of the paper not reproduced.",
+    "data": {"n_qubits": 8, "n_train": 10, "n_test": 1000},
+    "training": {
+        "optimizer": "spsa",
+        "iterations": 2000,
+        "checkpoint_every": 100,
+        "micro_batch": 32,
+        "spsa": {"a": 0.6, "c": 0.2, "A": 100, "alpha": 0.602, "gamma": 0.101}
+    }
+}

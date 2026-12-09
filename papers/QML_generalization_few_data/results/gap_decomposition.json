@@ -1,0 +1,1480 @@
+[
+  {
+    "sweep": "e1s_20261208-105019",
+    "runs": 15,
+    "max_test_loss_mismatch": 2.7755575615628914e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 8,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.07451221614659667,
+        "gap_in_distribution": 0.05379733512985101,
+        "gap_in_distribution_ci95": [
+          0.021491334098194086,
+          0.0928440828300578
+        ],
+        "shift": 0.020714881016745658,
+        "shift_ci95": [
+          0.01628688030468081,
+          0.02571942528928085
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.048072365826271016,
+        "gap_in_distribution": 0.025827790629948576,
+        "gap_in_distribution_ci95": [
+          0.011396410582945224,
+          0.04227452299460417
+        ],
+        "shift": 0.02224457519632244,
+        "shift_ci95": [
+          0.015601120117512975,
+          0.02903018223363117
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 30,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.03010496877512824,
+        "gap_in_distribution": 0.007375780908566115,
+        "gap_in_distribution_ci95": [
+          0.0037734954827923065,
+          0.011411945545718772
+        ],
+        "shift": 0.02272918786656212,
+        "shift_ci95": [
+          0.01834164197027246,
+          0.027346792971617555
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -0.4985434543430123,
+        "ci95": [
+          -0.7106873561723143,
+          -0.1947199497563403
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -1.1118683894437271,
+        "ci95": [
+          -1.3765367216115454,
+          -0.7227552535321373
+        ],
+        "undefined_fraction": 0.0
+      }
+    ],
+    "contrasts": []
+  },
+  {
+    "sweep": "e1s_margin_20261208-135759",
+    "runs": 20,
+    "max_test_loss_mismatch": 2.7755575615628914e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 8,
+        "n_train": 10,
+        "margin": 0.0,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 1000,
+        "test_points": 1000,
+        "gap_reported": 0.03340049520841457,
+        "gap_in_distribution": 0.03340049520841457,
+        "gap_in_distribution_ci95": [
+          0.02326231927815923,
+          0.044516866787508366
+        ],
+        "shift": 0.0,
+        "shift_ci95": [
+          0.0,
+          0.0
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 10,
+        "margin": 0.25,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 815,
+        "test_points": 1000,
+        "gap_reported": 0.04847953378541449,
+        "gap_in_distribution": 0.03763812469844111,
+        "gap_in_distribution_ci95": [
+          0.0224730946967968,
+          0.05279040368706629
+        ],
+        "shift": 0.010841409086973381,
+        "shift_ci95": [
+          0.007469837111078502,
+          0.014681948899247716
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 30,
+        "margin": 0.0,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 1000,
+        "test_points": 1000,
+        "gap_reported": 0.014277190228361792,
+        "gap_in_distribution": 0.014277190228361792,
+        "gap_in_distribution_ci95": [
+          0.01046446637021854,
+          0.018084024971757394
+        ],
+        "shift": 0.0,
+        "shift_ci95": [
+          0.0,
+          0.0
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 30,
+        "margin": 0.25,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 815,
+        "test_points": 1000,
+        "gap_reported": 0.029520804272333778,
+        "gap_in_distribution": 0.01613952575087026,
+        "gap_in_distribution_ci95": [
+          0.010837447894569056,
+          0.023761189495236396
+        ],
+        "shift": 0.013381278521463518,
+        "shift_ci95": [
+          0.010221727774308262,
+          0.017169895853261844
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 8,
+        "margin": 0.0,
+        "gap": "reported",
+        "n_train_values": [
+          10,
+          30
+        ],
+        "exponent": -0.773619192509674,
+        "ci95": [
+          -1.0758433516747206,
+          -0.43068332503110407
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.0,
+        "gap": "in_distribution",
+        "n_train_values": [
+          10,
+          30
+        ],
+        "exponent": -0.773619192509674,
+        "ci95": [
+          -1.0758433516747206,
+          -0.43068332503110407
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.25,
+        "gap": "reported",
+        "n_train_values": [
+          10,
+          30
+        ],
+        "exponent": -0.4515209649801159,
+        "ci95": [
+          -0.7049120532756328,
+          -0.15004197170281375
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.25,
+        "gap": "in_distribution",
+        "n_train_values": [
+          10,
+          30
+        ],
+        "exponent": -0.7707416176078464,
+        "ci95": [
+          -1.0758581456525587,
+          -0.4364843156751747
+        ],
+        "undefined_fraction": 0.0
+      }
+    ],
+    "contrasts": []
+  },
+  {
+    "sweep": "e1s_spsa_20261208-110636",
+    "runs": 5,
+    "max_test_loss_mismatch": 2.7755575615628914e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 8,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.03833555750334154,
+        "gap_in_distribution": 0.026622828974001887,
+        "gap_in_distribution_ci95": [
+          0.009587102873860947,
+          0.044500667961061516
+        ],
+        "shift": 0.011712728529339656,
+        "shift_ci95": [
+          0.008195308215656175,
+          0.016197231296134807
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [],
+    "contrasts": []
+  },
+  {
+    "sweep": "e1s_unshared_20261208-105741",
+    "runs": 15,
+    "max_test_loss_mismatch": 2.7755575615628914e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 8,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.07785589079869464,
+        "gap_in_distribution": 0.05289678946347787,
+        "gap_in_distribution_ci95": [
+          0.020402070285989903,
+          0.08625147543914921
+        ],
+        "shift": 0.024959101335216765,
+        "shift_ci95": [
+          0.01979604753200963,
+          0.03035779925959712
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.056616238795303885,
+        "gap_in_distribution": 0.032573073355049276,
+        "gap_in_distribution_ci95": [
+          0.010857196459066533,
+          0.05513380474826354
+        ],
+        "shift": 0.024043165440254616,
+        "shift_ci95": [
+          0.018152104353137726,
+          0.030420448285764262
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 30,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.03010675319002657,
+        "gap_in_distribution": 0.007598644870430991,
+        "gap_in_distribution_ci95": [
+          0.002384098485515622,
+          0.013717439698458003
+        ],
+        "shift": 0.02250810831959558,
+        "shift_ci95": [
+          0.016482250300847028,
+          0.029691672757432164
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -0.5343220810354611,
+        "ci95": [
+          -0.792661088751338,
+          -0.21643960338094714
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -1.104945417305806,
+        "ci95": [
+          -1.717246310197541,
+          -0.539810086631377
+        ],
+        "undefined_fraction": 0.0
+      }
+    ],
+    "contrasts": []
+  },
+  {
+    "sweep": "fig2a_20261208-124055",
+    "runs": 3,
+    "max_test_loss_mismatch": 2.0816681711721685e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 16,
+        "n_train": 30,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 6681,
+        "test_points": 10000,
+        "gap_reported": 0.033501709828533704,
+        "gap_in_distribution": 0.006735903580704552,
+        "gap_in_distribution_ci95": [
+          0.003425502509479703,
+          0.01025413150973209
+        ],
+        "shift": 0.02676580624782916,
+        "shift_ci95": [
+          0.024570982681895743,
+          0.02879417957298363
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [],
+    "contrasts": []
+  },
+  {
+    "sweep": "fig2b_20261208-110636",
+    "runs": 12,
+    "max_test_loss_mismatch": 1.1102230246251565e-16,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 16,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.09284619938244336,
+        "gap_in_distribution": 0.06309118972479741,
+        "gap_in_distribution_ci95": [
+          0.014472754552128448,
+          0.141876446563785
+        ],
+        "shift": 0.029755009657645947,
+        "shift_ci95": [
+          0.01856068378309408,
+          0.042787749739124116
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 16,
+        "n_train": 8,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.05610097414511628,
+        "gap_in_distribution": 0.03209756799604232,
+        "gap_in_distribution_ci95": [
+          0.01943900904571825,
+          0.0545512755121743
+        ],
+        "shift": 0.024003406149073966,
+        "shift_ci95": [
+          0.018215131606767694,
+          0.029782698358372623
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 16,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.08458228842821991,
+        "gap_in_distribution": 0.05202009227835719,
+        "gap_in_distribution_ci95": [
+          0.017482853185783027,
+          0.11639950557103174
+        ],
+        "shift": 0.03256219614986272,
+        "shift_ci95": [
+          0.027652773133754166,
+          0.039560730806309716
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 16,
+        "n_train": 25,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.03495927792621371,
+        "gap_in_distribution": 0.00575475360104603,
+        "gap_in_distribution_ci95": [
+          0.0009768511620980563,
+          0.010058087330726455
+        ],
+        "shift": 0.02920452432516768,
+        "shift_ci95": [
+          0.02521441580785272,
+          0.03289178100436501
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 16,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          8,
+          10,
+          25
+        ],
+        "exponent": -0.5712943071995985,
+        "ci95": [
+          -1.0117596084459417,
+          -0.05405256009106036
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 16,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          8,
+          10,
+          25
+        ],
+        "exponent": -1.4916455020092283,
+        "ci95": [
+          -2.2282460687128967,
+          -0.7564314102270372
+        ],
+        "undefined_fraction": 0.007499999999999951
+      }
+    ],
+    "contrasts": []
+  },
+  {
+    "sweep": "fig2c_20261208-124055",
+    "runs": 24,
+    "max_test_loss_mismatch": 5.551115123125783e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 8,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.07426981575162647,
+        "gap_in_distribution": 0.055086577713173594,
+        "gap_in_distribution_ci95": [
+          0.01613309961113888,
+          0.129380499800672
+        ],
+        "shift": 0.01918323803845287,
+        "shift_ci95": [
+          0.01457004118519279,
+          0.024088696861134434
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 14,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.045107959965428705,
+        "gap_in_distribution": 0.02430211098848115,
+        "gap_in_distribution_ci95": [
+          0.014532652221144079,
+          0.03814995013244753
+        ],
+        "shift": 0.020805848976947556,
+        "shift_ci95": [
+          0.014248190119421973,
+          0.02824429974265926
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 8,
+        "n_train": 19,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.033021078680194944,
+        "gap_in_distribution": 0.01402858481394434,
+        "gap_in_distribution_ci95": [
+          0.007615497483842927,
+          0.02318723137803574
+        ],
+        "shift": 0.018992493866250605,
+        "shift_ci95": [
+          0.014962746053199348,
+          0.023253144048163026
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 12,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.09940837817241256,
+        "gap_in_distribution": 0.0746028113582151,
+        "gap_in_distribution_ci95": [
+          0.021703098015744608,
+          0.16508797091198632
+        ],
+        "shift": 0.024805566814197478,
+        "shift_ci95": [
+          0.019775441063693885,
+          0.03154562535700998
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 12,
+        "n_train": 14,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.0402945832034551,
+        "gap_in_distribution": 0.019760580743670906,
+        "gap_in_distribution_ci95": [
+          0.00897045231327968,
+          0.032667295818668736
+        ],
+        "shift": 0.020534002459784196,
+        "shift_ci95": [
+          0.016826390334020412,
+          0.024482550728458497
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 12,
+        "n_train": 19,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.033470697074230914,
+        "gap_in_distribution": 0.010284406824980214,
+        "gap_in_distribution_ci95": [
+          0.004406870746329892,
+          0.016636924507441253
+        ],
+        "shift": 0.023186290249250698,
+        "shift_ci95": [
+          0.01713308660552275,
+          0.028738111731783565
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 16,
+        "n_train": 14,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.04156078525042472,
+        "gap_in_distribution": 0.017327918237795042,
+        "gap_in_distribution_ci95": [
+          0.005596899895702851,
+          0.025969423984594137
+        ],
+        "shift": 0.024232867012629677,
+        "shift_ci95": [
+          0.02100932044768457,
+          0.027357796717131646
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 16,
+        "n_train": 19,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "retained_test_points": 1333,
+        "test_points": 2000,
+        "gap_reported": 0.032837555572036776,
+        "gap_in_distribution": 0.008668224023194821,
+        "gap_in_distribution_ci95": [
+          0.00392124616718688,
+          0.013473890547094912
+        ],
+        "shift": 0.024169331548841957,
+        "shift_ci95": [
+          0.01787911222286055,
+          0.031115315674488483
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          14,
+          19
+        ],
+        "exponent": -0.5759515085836414,
+        "ci95": [
+          -0.9052749576514281,
+          -0.0422260054021164
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 8,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          14,
+          19
+        ],
+        "exponent": -0.9662090501015159,
+        "ci95": [
+          -1.254764262974929,
+          -0.18415196658887018
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 12,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          14,
+          19
+        ],
+        "exponent": -0.8310614679398566,
+        "ci95": [
+          -1.310978969336947,
+          -0.2509346741261676
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 12,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          14,
+          19
+        ],
+        "exponent": -1.4350178818660644,
+        "ci95": [
+          -2.120043763876782,
+          -0.5044724466890667
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 16,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          14,
+          19
+        ],
+        "exponent": -0.7714419430039989,
+        "ci95": [
+          -1.2837425710590438,
+          -0.3529960452593655
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 16,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          14,
+          19
+        ],
+        "exponent": -2.2681619690285366,
+        "ci95": [
+          -2.9137170130312877,
+          -1.4215194366995023
+        ],
+        "undefined_fraction": 0.0
+      }
+    ],
+    "contrasts": [
+      {
+        "n_train": 5,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "reported",
+        "difference": -0.02513856242078609,
+        "ci95": [
+          -0.04291842976251098,
+          -0.006454795993966971
+        ]
+      },
+      {
+        "n_train": 5,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "in_distribution",
+        "difference": -0.019516233645041507,
+        "ci95": [
+          -0.036597748480985126,
+          -0.005777847262419197
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "reported",
+        "difference": 0.004813376761973603,
+        "ci95": [
+          -0.027103962718980266,
+          0.023761915225189733
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "in_distribution",
+        "difference": 0.0045415302448102435,
+        "ci95": [
+          -0.018350025436976104,
+          0.0207018487242127
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          16
+        ],
+        "gap": "reported",
+        "difference": 0.0035471747150039867,
+        "ci95": [
+          -0.020744130502496818,
+          0.01891349161509818
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          16
+        ],
+        "gap": "in_distribution",
+        "difference": 0.006974192750686108,
+        "ci95": [
+          -0.010777649527179318,
+          0.017955928796325547
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "reported",
+        "difference": -0.00044961839403596937,
+        "ci95": [
+          -0.01860544187407203,
+          0.010354439756487996
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          12
+        ],
+        "gap": "in_distribution",
+        "difference": 0.0037441779889641254,
+        "ci95": [
+          -0.008428165290460145,
+          0.013206335255196953
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          16
+        ],
+        "gap": "reported",
+        "difference": 0.00018352310815816786,
+        "ci95": [
+          -0.020941544783353323,
+          0.014409606143514263
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          8,
+          16
+        ],
+        "gap": "in_distribution",
+        "difference": 0.005360360790749518,
+        "ci95": [
+          -0.00532465695372099,
+          0.014266288040999608
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          12,
+          16
+        ],
+        "gap": "reported",
+        "difference": -0.0012662020469696167,
+        "ci95": [
+          -0.006347819065142948,
+          0.0058634453020603725
+        ]
+      },
+      {
+        "n_train": 14,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          12,
+          16
+        ],
+        "gap": "in_distribution",
+        "difference": 0.002432662505875864,
+        "ci95": [
+          -0.0039337682919827885,
+          0.0073193129573931115
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          12,
+          16
+        ],
+        "gap": "reported",
+        "difference": 0.0006331415021941372,
+        "ci95": [
+          -0.003203492343896934,
+          0.006497660450831428
+        ]
+      },
+      {
+        "n_train": 19,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          12,
+          16
+        ],
+        "gap": "in_distribution",
+        "difference": 0.0016161828017853923,
+        "ci95": [
+          0.00028874632779033745,
+          0.0032040499559716686
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": "qubit_n6_n10_20261208-162612",
+    "runs": 30,
+    "max_test_loss_mismatch": 2.7755575615628914e-17,
+    "bootstrap": {
+      "draws": 2000,
+      "generator_seed": 0,
+      "resampled": "seeds (jointly over all cells of the sweep) and test points (jointly over all runs)",
+      "interval": "percentile 2.5-97.5"
+    },
+    "cells": [
+      {
+        "n_qubits": 6,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.10042251277715768,
+        "gap_in_distribution": 0.07704525338834539,
+        "gap_in_distribution_ci95": [
+          0.0399502160363331,
+          0.11510985557530534
+        ],
+        "shift": 0.023377259388812292,
+        "shift_ci95": [
+          0.017716729126309113,
+          0.029216012347730736
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 6,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.07304608658838885,
+        "gap_in_distribution": 0.04357096944223325,
+        "gap_in_distribution_ci95": [
+          0.015323633163312967,
+          0.07382722408394851
+        ],
+        "shift": 0.029475117146155583,
+        "shift_ci95": [
+          0.020775219724194164,
+          0.03846373145901265
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 6,
+        "n_train": 30,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.03337036362919259,
+        "gap_in_distribution": 0.010334519848686505,
+        "gap_in_distribution_ci95": [
+          0.005295108022339293,
+          0.0162129747010849
+        ],
+        "shift": 0.023035843780506087,
+        "shift_ci95": [
+          0.016923686135829796,
+          0.030548261130759227
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 10,
+        "n_train": 5,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.08384484838943007,
+        "gap_in_distribution": 0.058693012947265366,
+        "gap_in_distribution_ci95": [
+          0.026828467454611926,
+          0.09101356003247665
+        ],
+        "shift": 0.025151835442164715,
+        "shift_ci95": [
+          0.018550231600547192,
+          0.032135568924199345
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 10,
+        "n_train": 10,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.08258547858400499,
+        "gap_in_distribution": 0.05654141442800078,
+        "gap_in_distribution_ci95": [
+          0.014249592778745948,
+          0.10128281200120266
+        ],
+        "shift": 0.02604406415600421,
+        "shift_ci95": [
+          0.01979393860927493,
+          0.03554219852863833
+        ],
+        "seeds_with_negative_in_distribution_gap": 0
+      },
+      {
+        "n_qubits": 10,
+        "n_train": 30,
+        "margin": 0.5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "retained_test_points": 667,
+        "test_points": 1000,
+        "gap_reported": 0.0228938697022236,
+        "gap_in_distribution": 0.0037964996522374195,
+        "gap_in_distribution_ci95": [
+          -0.0002986000990253334,
+          0.007735631406773167
+        ],
+        "shift": 0.019097370049986177,
+        "shift_ci95": [
+          0.015280857797300441,
+          0.023464883511781453
+        ],
+        "seeds_with_negative_in_distribution_gap": 1
+      }
+    ],
+    "exponents": [
+      {
+        "n_qubits": 6,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -0.6238137328808786,
+        "ci95": [
+          -0.8665781233735759,
+          -0.3160046806270602
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 6,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -1.1383389992356163,
+        "ci95": [
+          -1.5500479538694283,
+          -0.7083338860133319
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 10,
+        "margin": 0.5,
+        "gap": "reported",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -0.7648023391897137,
+        "ci95": [
+          -0.9576049225225928,
+          -0.5006171423227582
+        ],
+        "undefined_fraction": 0.0
+      },
+      {
+        "n_qubits": 10,
+        "margin": 0.5,
+        "gap": "in_distribution",
+        "n_train_values": [
+          5,
+          10,
+          30
+        ],
+        "exponent": -1.6128436375337887,
+        "ci95": [
+          -2.787305112837357,
+          -1.0510994642380045
+        ],
+        "undefined_fraction": 0.03500000000000003
+      }
+    ],
+    "contrasts": [
+      {
+        "n_train": 5,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "reported",
+        "difference": 0.016577664387727606,
+        "ci95": [
+          -0.0005502026689816805,
+          0.03206246955362719
+        ]
+      },
+      {
+        "n_train": 5,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "in_distribution",
+        "difference": 0.018352240441080026,
+        "ci95": [
+          0.005780790378343452,
+          0.029993162573374102
+        ]
+      },
+      {
+        "n_train": 10,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "reported",
+        "difference": -0.00953939199561614,
+        "ci95": [
+          -0.028339597626158244,
+          0.005872059423953167
+        ]
+      },
+      {
+        "n_train": 10,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "in_distribution",
+        "difference": -0.012970444985767528,
+        "ci95": [
+          -0.02920497938609131,
+          0.0018717663742529838
+        ]
+      },
+      {
+        "n_train": 30,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "reported",
+        "difference": 0.010476493926968988,
+        "ci95": [
+          0.0017549224671752626,
+          0.020441048565503904
+        ]
+      },
+      {
+        "n_train": 30,
+        "margin": 0.5,
+        "n_qubits_pair": [
+          6,
+          10
+        ],
+        "gap": "in_distribution",
+        "difference": 0.006538020196449086,
+        "ci95": [
+          0.0029399178928260863,
+          0.010655018356802298
+        ]
+      }
+    ]
+  }
+]

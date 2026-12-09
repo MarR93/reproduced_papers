@@ -1,0 +1,16 @@
+{
+    "description": "Phase 5 classical baseline at n=16, N=30 on the cached 10000-point Fig. 2a test set (build the cache first: utils/build_ground_state_cache.py). MLP h=9 (103 parameters, QCNN n=16 has 105).",
+    "experiment": {"name": "observable_baseline"},
+    "data": {
+        "n_qubits": 16,
+        "n_train": 30,
+        "n_test": 10000,
+        "eval_batch_size": 25,
+        "compute_gap": false,
+        "loader_workers": 0,
+        "ground_state_cache": true
+    },
+    "model": {"backend": "classical", "classifier": "mlp", "hidden": 9, "l2": 0.001},
+    "training": {"optimizer": "adam", "iterations": 1000, "learning_rate": 0.01},
+    "evaluation": {"feature_estimation": "exact", "feature_shots": 8192}
+}

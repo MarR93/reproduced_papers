@@ -1,0 +1,6 @@
+{
+    "description": "Capacity control (claim C1, E7): same QCNN layout at n=8 with an independent block per position (T=19 instead of 5).",
+    "data": {"n_qubits": 8, "n_train": 10, "n_test": 1000},
+    "model": {"share_gates": false},
+    "training": {"optimizer": "adam", "iterations": 500, "checkpoint_every": 25, "learning_rate": 0.03, "micro_batch": 32}
+}

@@ -1,0 +1,6 @@
+{
+    "description": "Phase 4 photonic adaptation (not the paper's model): universal two-photon MerLin interferometer (QCNNClassifier with only the QDense stage) on the E1s phase-recognition task. The n-qubit ground state is amplitude-loaded as a two-photon state over 2*2^(n/2) modes; dense Fock outcomes grouped modulo 4. Same data, loss (Eq. 12), prediction rule and evaluation as qcnn_e1s_original.json. Sweep --n-qubits {6, 8, 10}, --n-train {5, 10, 30}, seeds 0-4. Full-batch training (MerLin's per-call cost is almost independent of batch size).",
+    "data": {"n_qubits": 8, "n_train": 10, "n_test": 1000, "eval_batch_size": 1000},
+    "model": {"backend": "merlin", "conv_pool_stages": 0},
+    "training": {"optimizer": "adam", "iterations": 300, "checkpoint_every": 25, "learning_rate": 0.03, "micro_batch": 1000}
+}

@@ -1,0 +1,19 @@
+{
+    "description": "E2 reduced: Fig. 2b protocol at n=16 with the first 2000 of the 10000 cached test points and checkpoints every 50 iterations (RED-tier budget: 43 ms per state per checkpoint). Label results 'partial'.",
+    "data": {
+        "n_qubits": 16,
+        "n_train": 10,
+        "n_test": 2000,
+        "eval_batch_size": 25,
+        "compute_gap": false,
+        "loader_workers": 0,
+        "ground_state_cache": true
+    },
+    "training": {
+        "optimizer": "adam",
+        "iterations": 500,
+        "checkpoint_every": 50,
+        "learning_rate": 0.03,
+        "micro_batch": 8
+    }
+}

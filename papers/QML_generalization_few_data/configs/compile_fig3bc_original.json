@@ -1,0 +1,15 @@
+{
+    "description": "E5 / paper Fig. 3b,c: n=9, computational-basis training, N in 16..30 via --n-train, 8 training sets as seeds 0-7. Trajectories (test vs training infidelity) are in metrics.json.",
+    "experiment": {"name": "compile"},
+    "data": {
+        "n_qubits": 9,
+        "n_train": 20,
+        "n_test": 20,
+        "train_distribution": "computational_basis",
+        "test_distribution": "haar",
+        "test_seed": 2002
+    },
+    "model": {"layout": "qft", "initialization": "random", "perturbation_epsilon": null},
+    "training": {"optimizer": "qfactor", "objective": "phase_sensitive", "record_every": 10, "max_iterations": 2000, "restarts": 4, "train_objective_tolerance": 1e-8},
+    "evaluation": {"frobenius_max_qubits": 10, "success_frobenius_threshold": 1e-5}
+}

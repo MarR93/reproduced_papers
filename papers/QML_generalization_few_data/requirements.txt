@@ -1,0 +1,14 @@
+# Paper dependencies (repository venv: Python 3.12).
+torch
+numpy
+scipy
+threadpoolctl
+pytest
+merlinquantum==0.4.2
+perceval-quandela>=1.2.1
+matplotlib
+# Notebook (notebook.ipynb) and its non-interactive execution
+pandas
+ipykernel
+nbformat
+nbclient

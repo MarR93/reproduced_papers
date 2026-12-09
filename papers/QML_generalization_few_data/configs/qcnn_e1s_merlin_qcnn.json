@@ -1,0 +1,6 @@
+{
+    "description": "Phase 4 photonic adaptation (not the paper's model): hierarchical two-photon MerLin QCNN (per level QConv(2,2), QConv(2,1), QPool(2); then QDense on 8 modes; outcomes grouped modulo 4) on the E1s task at n=6 (1 level). For n=8 pass --n-qubits 8 --conv-pool-stages 2. Same data, loss (Eq. 12), prediction rule and evaluation as qcnn_e1s_original.json.",
+    "data": {"n_qubits": 6, "n_train": 10, "n_test": 1000, "eval_batch_size": 1000},
+    "model": {"backend": "merlin", "conv_pool_stages": 1},
+    "training": {"optimizer": "adam", "iterations": 300, "checkpoint_every": 25, "learning_rate": 0.03, "micro_batch": 1000}
+}

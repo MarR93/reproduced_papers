@@ -1,0 +1,853 @@
+{
+  "reference": "qubit QCNN",
+  "tie_tolerance": 0.02,
+  "systems": {
+    "qubit QCNN": [
+      "outdir/sweeps/e1s_20261208-105019",
+      "outdir/sweeps/qubit_n6_n10_20261208-162612",
+      "outdir/sweeps/fig2a_20261208-124055"
+    ],
+    "classical MLP, 8192 shots": [
+      "outdir/sweeps/classical_shots_20261208-221823"
+    ],
+    "qubit QCNN unshared (T=19)": [
+      "outdir/sweeps/e1s_unshared_20261208-105741"
+    ],
+    "photonic conv+pool (MerLin)": [
+      "outdir/sweeps/merlin_qcnn_n6_20261208-162054",
+      "outdir/sweeps/merlin_qcnn_n8_20261208-180819"
+    ]
+  },
+  "filters": {
+    "qubit QCNN": "-",
+    "classical MLP, 8192 shots": "classifier=mlp",
+    "qubit QCNN unshared (T=19)": "-",
+    "photonic conv+pool (MerLin)": "-"
+  },
+  "table": [
+    {
+      "n_qubits": 6,
+      "n_train": 5,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 73.0,
+          "test_accuracy": {
+            "mean": 0.7212,
+            "std": 0.1314826984815873
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.27880000000000005,
+            "std": 0.1314826984815873
+          }
+        },
+        "photonic conv+pool (MerLin)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            32
+          ],
+          "median_wall_clock_s": 253.0,
+          "test_accuracy": {
+            "mean": 0.48100000000000004,
+            "std": 0.16503484480557434
+          },
+          "train_accuracy": {
+            "mean": 0.76,
+            "std": 0.21908902300206645
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.279,
+            "std": 0.14777178350415884
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": 0.24020000000000002,
+            "ci95": [
+              0.07854888995867748,
+              0.40185111004132257
+            ],
+            "verdict": "reference higher"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 6,
+      "n_train": 10,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 52.0,
+          "test_accuracy": {
+            "mean": 0.7638,
+            "std": 0.10089449935452378
+          },
+          "train_accuracy": {
+            "mean": 0.9400000000000001,
+            "std": 0.1341640786499874
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.1762,
+            "std": 0.05059347784052801
+          }
+        },
+        "photonic conv+pool (MerLin)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            32
+          ],
+          "median_wall_clock_s": 253.0,
+          "test_accuracy": {
+            "mean": 0.4476,
+            "std": 0.14282086682274409
+          },
+          "train_accuracy": {
+            "mean": 0.64,
+            "std": 0.1816590212458495
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.1924,
+            "std": 0.15019254309052765
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": 0.3162,
+            "ci95": [
+              0.03429933707709171,
+              0.5981006629229082
+            ],
+            "verdict": "reference higher"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 6,
+      "n_train": 30,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 24.0,
+          "test_accuracy": {
+            "mean": 0.8099999999999999,
+            "std": 0.17980684080423637
+          },
+          "train_accuracy": {
+            "mean": 0.9199999999999999,
+            "std": 0.17888543819998318
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.10999999999999999,
+            "std": 0.01817965896269786
+          }
+        },
+        "photonic conv+pool (MerLin)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            32
+          ],
+          "median_wall_clock_s": 270.0,
+          "test_accuracy": {
+            "mean": 0.5856,
+            "std": 0.16966820562497853
+          },
+          "train_accuracy": {
+            "mean": 0.6799999999999999,
+            "std": 0.19522067285795097
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.09440000000000003,
+            "std": 0.030029059999348053
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": 0.22440000000000002,
+            "ci95": [
+              -0.017703147559276378,
+              0.4665031475592764
+            ],
+            "verdict": "no separation"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 8,
+      "n_train": 5,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 37.0,
+          "test_accuracy": {
+            "mean": 0.7564,
+            "std": 0.15969126463272812
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.24359999999999998,
+            "std": 0.15969126463272812
+          }
+        },
+        "classical MLP, 8192 shots": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            81
+          ],
+          "median_wall_clock_s": 3.0,
+          "test_accuracy": {
+            "mean": 0.7964,
+            "std": 0.15886566652363876
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.20359999999999995,
+            "std": 0.15886566652363876
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.040000000000000015,
+            "ci95": [
+              -0.09281817397530683,
+              0.012818173975306796
+            ],
+            "verdict": "no separation"
+          }
+        },
+        "qubit QCNN unshared (T=19)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            285
+          ],
+          "median_wall_clock_s": 61.0,
+          "test_accuracy": {
+            "mean": 0.795,
+            "std": 0.08920762299265685
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.205,
+            "std": 0.08920762299265685
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.03859999999999999,
+            "ci95": [
+              -0.1419367356173235,
+              0.06473673561732352
+            ],
+            "verdict": "no separation"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 8,
+      "n_train": 10,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 37.0,
+          "test_accuracy": {
+            "mean": 0.7365999999999999,
+            "std": 0.1552765275242849
+          },
+          "train_accuracy": {
+            "mean": 0.9,
+            "std": 0.17320508075688773
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.1634,
+            "std": 0.07817160609837821
+          }
+        },
+        "classical MLP, 8192 shots": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            81
+          ],
+          "median_wall_clock_s": 3.0,
+          "test_accuracy": {
+            "mean": 0.8648,
+            "std": 0.08138304491723075
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.1352,
+            "std": 0.08138304491723075
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.1282,
+            "ci95": [
+              -0.3437751845533986,
+              0.0873751845533986
+            ],
+            "verdict": "no separation"
+          }
+        },
+        "qubit QCNN unshared (T=19)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            285
+          ],
+          "median_wall_clock_s": 58.0,
+          "test_accuracy": {
+            "mean": 0.8228,
+            "std": 0.05081043199973799
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.1772,
+            "std": 0.05081043199973799
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.08619999999999998,
+            "ci95": [
+              -0.2888717447868989,
+              0.11647174478689894
+            ],
+            "verdict": "no separation"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 8,
+      "n_train": 30,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            75
+          ],
+          "median_wall_clock_s": 43.0,
+          "test_accuracy": {
+            "mean": 0.8865999999999999,
+            "std": 0.027906988372090626
+          },
+          "train_accuracy": {
+            "mean": 0.9933333333333334,
+            "std": 0.014907119849998594
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.10673333333333332,
+            "std": 0.03148050543149242
+          }
+        },
+        "classical MLP, 8192 shots": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            81
+          ],
+          "median_wall_clock_s": 3.0,
+          "test_accuracy": {
+            "mean": 0.9316000000000001,
+            "std": 0.006426507605223812
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.06839999999999997,
+            "std": 0.006426507605223812
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.04500000000000002,
+            "ci95": [
+              -0.07316415842417444,
+              -0.016835841575825603
+            ],
+            "verdict": "system higher"
+          }
+        },
+        "qubit QCNN unshared (T=19)": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            285
+          ],
+          "median_wall_clock_s": 49.0,
+          "test_accuracy": {
+            "mean": 0.8994,
+            "std": 0.020181674856165944
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.10059999999999998,
+            "std": 0.020181674856165944
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_difference": -0.012800000000000011,
+            "ci95": [
+              -0.035294346329504345,
+              0.009694346329504321
+            ],
+            "verdict": "no separation"
+          }
+        },
+        "photonic conv+pool (MerLin)": {
+          "runs": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "parameters": [
+            36
+          ],
+          "median_wall_clock_s": 10021.0,
+          "test_accuracy": {
+            "mean": 0.5976666666666667,
+            "std": 0.11056370712550001
+          },
+          "train_accuracy": {
+            "mean": 0.7555555555555555,
+            "std": 0.18358568490953675
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.15788888888888888,
+            "std": 0.09834877468215594
+          },
+          "paired_vs_reference": {
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "mean_difference": 0.27199999999999996,
+            "ci95": [
+              -0.017793589967626422,
+              0.5617935899676263
+            ],
+            "verdict": "no separation"
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 10,
+      "n_train": 5,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            105
+          ],
+          "median_wall_clock_s": 51.0,
+          "test_accuracy": {
+            "mean": 0.7253999999999999,
+            "std": 0.165669248806168
+          },
+          "train_accuracy": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.2746,
+            "std": 0.165669248806168
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 10,
+      "n_train": 10,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            105
+          ],
+          "median_wall_clock_s": 64.0,
+          "test_accuracy": {
+            "mean": 0.7742,
+            "std": 0.0945843538858304
+          },
+          "train_accuracy": {
+            "mean": 0.9800000000000001,
+            "std": 0.04472135954999579
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.20579999999999998,
+            "std": 0.10457628794330004
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 10,
+      "n_train": 30,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 5,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parameters": [
+            105
+          ],
+          "median_wall_clock_s": 122.0,
+          "test_accuracy": {
+            "mean": 0.8404,
+            "std": 0.042240975367526724
+          },
+          "train_accuracy": {
+            "mean": 0.9733333333333334,
+            "std": 0.04346134936801765
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.13293333333333335,
+            "std": 0.0054640237513718425
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.47,
+        "test_label_counts": [
+          470,
+          229,
+          245,
+          56
+        ]
+      }
+    },
+    {
+      "n_qubits": 16,
+      "n_train": 30,
+      "systems": {
+        "qubit QCNN": {
+          "runs": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "parameters": [
+            105
+          ],
+          "median_wall_clock_s": 4326.0,
+          "test_accuracy": {
+            "mean": 0.8304666666666667,
+            "std": 0.12861882962200102
+          },
+          "train_accuracy": {
+            "mean": 0.9222222222222222,
+            "std": 0.13471506281091264
+          },
+          "generalization_gap_accuracy": {
+            "mean": 0.09175555555555559,
+            "std": 0.011919001325303755
+          }
+        }
+      },
+      "trivial_references": {
+        "uniform_guess": 0.25,
+        "majority_class": 0.4558,
+        "test_label_counts": [
+          4558,
+          2417,
+          2420,
+          605
+        ]
+      }
+    }
+  ]
+}

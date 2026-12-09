@@ -1,0 +1,17 @@
+{
+    "description": "E6 / paper Fig. 4: textbook QFT gates perturbed by epsilon=0.1 (spectral norm), N in {1, 2} via --n-train, training on random MPS chi=2, testing on 20 random MPS chi=10. Paper n in {10, 20, 30, 40}; statevector here covers n <= 20 via --n-qubits (30, 40 need MPS, RED).",
+    "experiment": {"name": "compile"},
+    "data": {
+        "n_qubits": 10,
+        "n_train": 2,
+        "n_test": 20,
+        "train_distribution": "random_mps",
+        "train_bond_dimension": 2,
+        "test_distribution": "random_mps",
+        "test_bond_dimension": 10,
+        "test_seed": 2002
+    },
+    "model": {"layout": "qft", "initialization": "near_solution", "perturbation_epsilon": 0.1},
+    "training": {"optimizer": "qfactor", "objective": "phase_sensitive", "record_every": 10, "max_iterations": 3000, "restarts": 1, "train_objective_tolerance": 1e-11},
+    "evaluation": {"frobenius_max_qubits": 12, "success_frobenius_threshold": 1e-5}
+}

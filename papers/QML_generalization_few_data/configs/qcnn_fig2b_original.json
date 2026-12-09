@@ -1,0 +1,19 @@
+{
+    "description": "E2 / paper Fig. 2b: n=16, N in {5, 8, 10, 25} via --n-train; test vs train accuracy at every checkpoint. Paper test set: 10000 points.",
+    "data": {
+        "n_qubits": 16,
+        "n_train": 10,
+        "n_test": 10000,
+        "eval_batch_size": 25,
+        "compute_gap": false,
+        "loader_workers": 0,
+        "ground_state_cache": true
+    },
+    "training": {
+        "optimizer": "adam",
+        "iterations": 500,
+        "checkpoint_every": 50,
+        "learning_rate": 0.03,
+        "micro_batch": 8
+    }
+}

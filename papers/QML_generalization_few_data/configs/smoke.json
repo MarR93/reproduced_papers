@@ -1,0 +1,6 @@
+{
+    "description": "Smoke run: tiny QCNN training at n=8 (forward pass, training steps, checkpoint evaluation, evidence files). Not a scientific result.",
+    "data": {"n_train": 5, "n_validation": 20, "n_test": 40, "eval_batch_size": 20},
+    "training": {"iterations": 5, "checkpoint_every": 2},
+    "evaluation": {"shots": 256}
+}

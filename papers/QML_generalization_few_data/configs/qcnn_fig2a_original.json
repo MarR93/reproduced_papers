@@ -1,0 +1,19 @@
+{
+    "description": "E1 / paper Fig. 2a: QCNN at n=16 trained on N=30 points away from the boundaries, scored on 10000 uniform test points read from the ground-state cache (build it first: utils/build_ground_state_cache.py). Only the initial and final checkpoints are scored (Fig. 2a shows the trained model); per-point predictions are in test_predictions.csv.",
+    "data": {
+        "n_qubits": 16,
+        "n_train": 30,
+        "n_test": 10000,
+        "eval_batch_size": 25,
+        "compute_gap": false,
+        "loader_workers": 0,
+        "ground_state_cache": true
+    },
+    "training": {
+        "optimizer": "adam",
+        "iterations": 500,
+        "checkpoint_every": 500,
+        "learning_rate": 0.03,
+        "micro_batch": 8
+    }
+}

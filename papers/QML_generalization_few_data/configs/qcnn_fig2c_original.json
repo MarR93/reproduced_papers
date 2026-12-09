@@ -1,0 +1,17 @@
+{
+    "description": "E3 / paper Fig. 2c: N in {5, 14, 19} via --n-train and n in {8, 12, 16} via --n-qubits (paper n=32 needs MPS, RED). 2000 test points per n; at n=16 set data.ground_state_cache via the n=16 overlay (see LOG.md commands).",
+    "data": {
+        "n_qubits": 8,
+        "n_train": 14,
+        "n_test": 2000,
+        "eval_batch_size": 25,
+        "loader_workers": 0
+    },
+    "training": {
+        "optimizer": "adam",
+        "iterations": 500,
+        "checkpoint_every": 50,
+        "learning_rate": 0.03,
+        "micro_batch": 8
+    }
+}

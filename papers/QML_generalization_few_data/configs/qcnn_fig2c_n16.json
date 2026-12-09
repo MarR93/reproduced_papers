@@ -1,0 +1,19 @@
+{
+    "description": "E3 / paper Fig. 2c at n=16: N in {14, 19} via --n-train (N=5 comes from the Fig. 2b sweep), first 2000 cached test points, ground states of validation/test read from the cache.",
+    "data": {
+        "n_qubits": 16,
+        "n_train": 14,
+        "n_test": 2000,
+        "eval_batch_size": 25,
+        "loader_workers": 0,
+        "ground_state_cache": true,
+        "compute_gap": false
+    },
+    "training": {
+        "optimizer": "adam",
+        "iterations": 500,
+        "checkpoint_every": 50,
+        "learning_rate": 0.03,
+        "micro_batch": 8
+    }
+}

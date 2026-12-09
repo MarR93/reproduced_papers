@@ -1,0 +1,31 @@
+{
+    "description": "E4 substitute (Phase 3 decision D-P3-2): Fig. 3a protocol with every QFT-layout gate initialized at spectral-norm distance epsilon=0.1 from the textbook QFT gate (as in paper Fig. 4) instead of random gates, because the fixed-layout optimizer does not train from random gates for n >= 4 (LOG.md). Isolates generalization from structure search; not the paper's VAns protocol. n via --n-qubits, N via --n-train, --train-distribution computational_basis or haar, 8 repetitions as seeds 0-7.",
+    "experiment": {
+        "name": "compile"
+    },
+    "data": {
+        "n_qubits": 5,
+        "n_train": 8,
+        "n_test": 20,
+        "train_distribution": "computational_basis",
+        "test_distribution": "haar",
+        "test_seed": 2002
+    },
+    "model": {
+        "layout": "qft",
+        "initialization": "near_solution",
+        "perturbation_epsilon": 0.1
+    },
+    "training": {
+        "optimizer": "qfactor",
+        "objective": "phase_sensitive",
+        "record_every": 50,
+        "max_iterations": 1500,
+        "restarts": 1,
+        "train_objective_tolerance": 1e-11
+    },
+    "evaluation": {
+        "frobenius_max_qubits": 10,
+        "success_frobenius_threshold": 1e-05
+    }
+}

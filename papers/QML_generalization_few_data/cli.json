@@ -1,0 +1,233 @@
+{
+  "description": "Generalization in QML from few training data (Caro et al. 2022): QCNN phase recognition and QFT compiling runs",
+  "arguments": [
+    {
+      "flags": [
+        "--experiment"
+      ],
+      "help": "Experiment to run: qcnn_phase, compile, photonic_compile or observable_baseline",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "experiment.name"
+      }
+    },
+    {
+      "flags": [
+        "--n-qubits"
+      ],
+      "help": "Number of qubits n",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.n_qubits"
+      }
+    },
+    {
+      "flags": [
+        "--n-train"
+      ],
+      "help": "Training-set size N",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.n_train"
+      }
+    },
+    {
+      "flags": [
+        "--n-test"
+      ],
+      "help": "Test-set size",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.n_test"
+      }
+    },
+    {
+      "flags": [
+        "--train-distribution"
+      ],
+      "help": "Compiling training inputs: computational_basis, haar or random_mps (compile); fock_basis or haar (photonic_compile)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.train_distribution"
+      }
+    },
+    {
+      "flags": [
+        "--optimizer"
+      ],
+      "help": "QCNN: adam or spsa; compiler: qfactor or adam",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.optimizer"
+      }
+    },
+    {
+      "flags": [
+        "--iterations"
+      ],
+      "help": "QCNN training iterations",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.iterations"
+      }
+    },
+    {
+      "flags": [
+        "--learning-rate"
+      ],
+      "help": "Adam learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.learning_rate"
+      }
+    },
+    {
+      "flags": [
+        "--num-threads"
+      ],
+      "help": "torch CPU threads",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "num_threads"
+      }
+    },
+    {
+      "flags": [
+        "--boundary-margin"
+      ],
+      "help": "Minimum distance of training points to a phase boundary",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.boundary_margin"
+      }
+    },
+    {
+      "flags": [
+        "--conv-pool-stages"
+      ],
+      "help": "Photonic QCNN (model.backend = merlin): number of QConv+QConv+QPool levels before QDense; 0 = universal dense interferometer",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.conv_pool_stages"
+      }
+    },
+    {
+      "flags": [
+        "--n-modes"
+      ],
+      "help": "Photonic compiling (experiment photonic_compile): number of optical modes",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.n_modes"
+      }
+    },
+    {
+      "flags": [
+        "--sweep-id"
+      ],
+      "help": "Sweep identifier recorded in run_status.json (set by utils/sweep.py)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "sweep_id"
+      }
+    },
+    {
+      "flags": [
+        "--candidate"
+      ],
+      "help": "Candidate label recorded in run_status.json (set by utils/sweep.py)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "candidate"
+      }
+    },
+    {
+      "flags": [
+        "--repetition"
+      ],
+      "help": "Repetition index recorded in run_status.json (set by utils/sweep.py)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "repetition"
+      }
+    },
+    {
+      "flags": [
+        "--classifier"
+      ],
+      "help": "Phase 5 baseline classifier: logistic or mlp",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.classifier"
+      }
+    },
+    {
+      "flags": [
+        "--hidden"
+      ],
+      "help": "Hidden width of the Phase 5 MLP baseline",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.hidden"
+      }
+    },
+    {
+      "flags": [
+        "--l2"
+      ],
+      "help": "L2 penalty on the Phase 5 baseline weights",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.l2"
+      }
+    },
+    {
+      "flags": [
+        "--feature-estimation"
+      ],
+      "help": "Phase 5 baseline features: exact or shots",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "evaluation.feature_estimation"
+      }
+    }
+  ]
+}

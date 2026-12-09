@@ -1,0 +1,30 @@
+{
+    "description": "Ambiguity A1 control for E4: same as compile_fig3a_original.json but the qFactor sweeps optimize the paper's stated phase-blind risk (each target rephased before every sweep), which cannot fix the relative phases of computational-basis inputs.",
+    "experiment": {
+        "name": "compile"
+    },
+    "data": {
+        "n_qubits": 5,
+        "n_train": 8,
+        "n_test": 20,
+        "train_distribution": "computational_basis",
+        "test_distribution": "haar",
+        "test_seed": 2002
+    },
+    "model": {
+        "layout": "qft",
+        "initialization": "random",
+        "perturbation_epsilon": null
+    },
+    "training": {
+        "optimizer": "qfactor",
+        "objective": "phase_blind",
+        "record_every": 10, "max_iterations": 2000,
+        "restarts": 4,
+        "train_objective_tolerance": 1e-08
+    },
+    "evaluation": {
+        "frobenius_max_qubits": 10,
+        "success_frobenius_threshold": 1e-05
+    }
+}

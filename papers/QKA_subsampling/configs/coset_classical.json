@@ -1,0 +1,48 @@
+{
+  "description": "Baseline B5 on Coset LCE (96/32): best classical-kernel SVC on a 20% validation split.",
+  "experiment": {
+    "name": "coset_classical",
+    "kind": "classical_grid",
+    "paper_reference": "added baseline B5",
+    "validity_label": "paper-faithful"
+  },
+  "dataset": {
+    "name": "coset",
+    "path": "QKA_subsampling/coset_lce/dataset_graph7.csv",
+    "expected_sha256": "357b4356a558c5b8387e9765a955327fc2786b4d231483f57b7504ca0e3788ba",
+    "num_train": 96,
+    "num_test": 32
+  },
+  "classical_grid": {
+    "kernels": [
+      "linear",
+      "poly2",
+      "poly3",
+      "rbf"
+    ],
+    "c_values": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "gamma_values": [
+      "scale",
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "validation_fraction": 0.2,
+    "poly_gamma_values": [
+      "scale",
+      0.001,
+      0.01,
+      0.1,
+      1
+    ]
+  }
+}

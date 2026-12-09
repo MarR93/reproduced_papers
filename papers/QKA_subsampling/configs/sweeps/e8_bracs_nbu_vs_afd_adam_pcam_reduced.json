@@ -1,0 +1,45 @@
+{
+  "name": "e8_bracs_nbu_vs_afd_adam_pcam_reduced",
+  "description": "RED-tier reduction of e8_bracs_nbu_vs_afd_adam_pcam.json: seeds 0-2 instead of 0-4, maxiter 100 instead of 400 for every cell (full-kernel run ~2.4-4 h at 400).",
+  "base_config": "configs/bracs_nbu_vs_afd_adam_pcam.json",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ansatze": [
+    "HE",
+    "RA"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "max_parallel": 4,
+  "threads_per_run": 2,
+  "overrides": {
+    "training": {
+      "optimizer_options": {
+        "maxiter": 100
+      }
+    }
+  }
+}

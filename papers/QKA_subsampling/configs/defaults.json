@@ -1,0 +1,64 @@
+{
+  "description": "QKA_subsampling defaults: lightweight runnable ZZ ad hoc / SPSA / HE sub-kernel cell (k=8, s=1, 5 iterations). Named configs overlay this file.",
+  "seed": 0,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "experiment": {
+    "name": "defaults_smoke",
+    "kind": "qka",
+    "paper_reference": "E1 (reduced)",
+    "validity_label": "reduced"
+  },
+  "dataset": {
+    "name": "zz",
+    "num_features": 2,
+    "train_per_class": 48,
+    "test_per_class": 16,
+    "gap": 0.2
+  },
+  "kernel": {
+    "backend": "statevector",
+    "feature_map": "zz",
+    "feature_map_options": {
+      "reps": 2
+    },
+    "num_qubits": 2,
+    "ansatz": "HE",
+    "ansatz_reps": 3,
+    "init_scale": 0.25
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 5,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": 8,
+    "num_subkernels": 1,
+    "sampler": "stratified_epoch",
+    "switching": "per_iteration",
+    "loss_svc_c": 1.0
+  },
+  "evaluation": {
+    "svc_c": 1.0,
+    "c_grid": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "validation_fraction": 0.2,
+    "controls": [
+      "untrained",
+      "final_iterate",
+      "feature_map_only"
+    ],
+    "trajectory_eval_every": 0
+  }
+}

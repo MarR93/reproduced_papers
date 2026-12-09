@@ -1,0 +1,30 @@
+# Statistics summary (test ROC AUC, mean ± std over seeds)
+
+Equivalence: paired 95 % bootstrap CI of the difference to the full kernel inside ±0.02 ROC AUC and ±0.05 F1. 'lower' = ROC AUC difference CI entirely below zero. 'non-inf.' (post hoc, not the predeclared rule): ROC AUC difference CI lower bound ≥ −0.02. Speed-up: per-cell paired median, s·k(k−1)/2 queries per evaluation to the lowest-loss stop.
+
+| sweep | label | ansatz | full (ours) | full (paper) | sub cells (ours) | sub (paper) | equiv / not shown / lower | non-inf. | untrained | feature map only | classical B5 | speed-up (ours) | speed-up (paper) |
+|---|---|---|---|---:|---|---|---|---|---:|---:|---|---|---|
+| e1_zz_spsa | paper-accurate; 5 seeds | HE | 0.997 ± 0.003 | 0.98 | 0.959–1.000 | 0.960–1.000 | 3 / 9 / 0 (of 12) | 8 | 0.927 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 0.7–857.6 | 0.4–457.4 |
+| e1_zz_spsa | paper-accurate; 5 seeds | RA | 1.000 ± 0.000 | 0.98 | 0.959–1.000 | 0.865–0.990 | 1 / 11 / 1 (of 12) | 4 | 0.954 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 0.6–1162.7 | 0.3–171.4 |
+| e2_zz_adam | paper-accurate; 5 seeds | HE | 0.945 ± 0.087 | 0.985 | 0.943–0.996 | 0.915–0.985 | 0 / 12 / 0 (of 12) | 7 | 0.927 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 0.2–75.6 | 2.0–101912.0 |
+| e2_zz_adam | paper-accurate; 5 seeds | RA | 0.960 ± 0.050 | 0.91 | 0.945–0.978 | 0.850–0.985 | 0 / 12 / 0 (of 12) | 4 | 0.954 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 3.5–928.9 | 0.0–3018.2 |
+| e3_zz_gd | paper-accurate; 5 seeds | HE | 1.000 ± 0.000 | 0.98 | 0.948–1.000 | 0.850–0.990 | 5 / 7 / 2 (of 12) | 7 | 0.927 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 0.6–513.2 | 0.5–2554.5 |
+| e3_zz_gd | paper-accurate; 5 seeds | RA | 1.000 ± 0.000 | 0.98 | 0.958–1.000 | 0.810–0.990 | 4 / 8 / 1 (of 12) | 4 | 0.954 | 1.000 | 0.819 ± 0.133 (F1 0.730; 5 seeds) | 1.1–875.4 | 0.3–987.9 |
+| e4_coset_spsa | paper-accurate; 5 seeds | HE | 0.994 ± 0.011 | 1.0 | 0.747–1.000 | 0.694–1.000 | 0 / 12 / 3 (of 12) | 9 | 0.731 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 0.5–722.5 | 0.5–837.0 |
+| e4_coset_spsa | paper-accurate; 5 seeds | RA | 1.000 ± 0.000 | 1.0 | 0.918–1.000 | 0.616–1.000 | 9 / 3 / 3 (of 12) | 9 | 0.891 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 1.3–866.1 | 0.5–480.6 |
+| e5_coset_adam | paper-accurate; 5 seeds | HE | 1.000 ± 0.000 | 1.0 | 0.959–1.000 | 0.694–1.000 | 6 / 6 / 2 (of 12) | 8 | 0.731 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 1.8–585.8 | 0.9–408.8 |
+| e5_coset_adam | paper-accurate; 5 seeds | RA | 1.000 ± 0.000 | 1.0 | 0.952–1.000 | 0.722–1.000 | 8 / 4 / 0 (of 12) | 9 | 0.891 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 0.8–485.8 | 0.5–201.7 |
+| e6_coset_gd | paper-accurate; 5 seeds | HE | 1.000 ± 0.000 | 1.0 | 0.770–1.000 | 0.490–1.000 | 9 / 3 / 3 (of 12) | 9 | 0.731 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 1.6–1251.0 | 0.5–1315.1 |
+| e6_coset_gd | paper-accurate; 5 seeds | RA | 1.000 ± 0.000 | 1.0 | 0.906–1.000 | 0.702–1.000 | 9 / 3 / 3 (of 12) | 9 | 0.891 | 0.816 | 0.940 ± 0.031 (F1 0.839; 5 seeds) | 1.4–904.8 | 0.5–260.9 |
+| e7_bracs_af_vs_d_spsa_pcam | substitute-data; 5 seeds | HE | 0.829 ± 0.017 | 0.793 | 0.816–0.818 | 0.774–0.793 | 0 / 4 / 2 (of 4) | 0 | 0.814 | 0.823 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 1396.9–30740.9 | 61.6–494.2 |
+| e7_bracs_af_vs_d_spsa_pcam | substitute-data; 5 seeds | RA | 0.831 ± 0.018 | 0.745 | 0.823–0.829 | 0.773–0.789 | 2 / 2 / 0 (of 4) | 2 | 0.831 | 0.823 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 3663.3–52993.3 | 67.5–583.1 |
+| e7_bracs_af_vs_d_adam_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | HE | 0.841 ± 0.010 | 0.791 | 0.822–0.824 | 0.777–0.789 | 0 / 4 / 4 (of 4) | 0 | 0.823 | 0.833 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 1257.4–25529.1 | 45.6–361.1 |
+| e7_bracs_af_vs_d_adam_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | RA | 0.837 ± 0.009 | 0.774 | 0.827–0.842 | 0.770–0.791 | 0 / 4 / 0 (of 4) | 1 | 0.844 | 0.833 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 4734.0–61999.2 | 63.0–580.3 |
+| e7_bracs_af_vs_d_gd_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | HE | 0.836 ± 0.003 | 0.775 | 0.820–0.821 | 0.751–0.789 | 0 / 4 / 0 (of 4) | 0 | 0.823 | 0.833 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 3381.3–72940.2 | 42.3–351.8 |
+| e7_bracs_af_vs_d_gd_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | RA | 0.843 ± 0.013 | 0.783 | 0.827–0.842 | 0.767–0.795 | 1 / 3 / 1 (of 4) | 1 | 0.844 | 0.833 | 0.826 ± 0.023 (F1 0.747; 5 seeds) | 4151.1–72940.2 | 19.8–149.2 |
+| e8_bracs_nbu_vs_afd_spsa_pcam | substitute-data; 5 seeds | HE | 0.838 ± 0.022 | 0.844 | 0.831–0.833 | 0.833–0.843 | 3 / 1 / 0 (of 4) | 3 | 0.831 | 0.829 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 5502.0–134068.0 | 174.3–1382.5 |
+| e8_bracs_nbu_vs_afd_spsa_pcam | substitute-data; 5 seeds | RA | 0.836 ± 0.021 | 0.83 | 0.831–0.836 | 0.831–0.841 | 4 / 0 / 0 (of 4) | 4 | 0.833 | 0.829 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 4171.6–71768.8 | 194.8–1593.0 |
+| e8_bracs_nbu_vs_afd_adam_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | HE | 0.835 ± 0.026 | 0.834 | 0.835–0.837 | 0.826–0.850 | 4 / 0 / 0 (of 4) | 4 | 0.834 | 0.833 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 9044.9–263302.6 | 43.1–365.0 |
+| e8_bracs_nbu_vs_afd_adam_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | RA | 0.837 ± 0.028 | 0.83 | 0.834–0.843 | 0.830–0.848 | 3 / 1 / 0 (of 4) | 4 | 0.838 | 0.833 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 6817.6–239740.4 | 111.2–895.9 |
+| e8_bracs_nbu_vs_afd_gd_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | HE | 0.844 ± 0.017 | 0.822 | 0.834–0.835 | 0.835–0.839 | 0 / 4 / 0 (of 4) | 0 | 0.834 | 0.833 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 9356.8–263302.6 | 42.1–355.4 |
+| e8_bracs_nbu_vs_afd_gd_pcam_reduced | substitute-data, partial (reduced compute); 3 seeds | RA | 0.835 ± 0.024 | 0.833 | 0.837–0.838 | 0.834–0.843 | 4 / 0 / 0 (of 4) | 4 | 0.838 | 0.833 | 0.833 ± 0.015 (F1 0.758; 5 seeds) | 10175.5–357821.4 | 111.9–862.8 |

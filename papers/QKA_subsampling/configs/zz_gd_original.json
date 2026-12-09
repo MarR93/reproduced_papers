@@ -1,0 +1,23 @@
+{
+  "description": "ZZ ad hoc (2 qubits, gap 0.2, 96/32), GD with App. A settings (maxiter 200). Full kernel by default; sweeps override ansatz, k and s.",
+  "experiment": {
+    "name": "zz_gd_original",
+    "kind": "qka",
+    "paper_reference": "E3: App. E Table V",
+    "validity_label": "paper-faithful"
+  },
+  "training": {
+    "optimizer": "GD",
+    "optimizer_options": {
+      "maxiter": 200,
+      "learning_rate": 0.01,
+      "tol": 1e-07,
+      "perturbation": null
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "trajectory_eval_every": 10
+  }
+}

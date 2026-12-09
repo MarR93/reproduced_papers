@@ -1,0 +1,36 @@
+{
+  "description": "Smoke: PCam substitute at AF-vs-D size (1566/275), 10-qubit IQP, SPSA HE k=16 s=1, 5 iterations, C selected on validation.",
+  "experiment": {
+    "name": "bracs_af_vs_d_spsa_reduced",
+    "kind": "qka",
+    "paper_reference": "E7 (reduced)",
+    "validity_label": "substitute-data, reduced"
+  },
+  "dataset": {
+    "name": "pcam",
+    "features_path": "QKA_subsampling/pcam_substitute/features/resnet18_imagenet1k_v1.npz",
+    "num_train": 1566,
+    "num_test": 275,
+    "num_components": 10
+  },
+  "kernel": {
+    "feature_map": "iqp",
+    "feature_map_options": {
+      "bandwidth": "2/n"
+    },
+    "num_qubits": 10
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 5,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": 16,
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "svc_c": "select"
+  }
+}

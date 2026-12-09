@@ -1,0 +1,23 @@
+{
+  "description": "ZZ ad hoc (2 qubits, gap 0.2, 96/32), ADAM with App. A settings (maxiter 200). Full kernel by default; sweeps override ansatz, k and s.",
+  "experiment": {
+    "name": "zz_adam_original",
+    "kind": "qka",
+    "paper_reference": "E2: App. E Table IV",
+    "validity_label": "paper-faithful"
+  },
+  "training": {
+    "optimizer": "ADAM",
+    "optimizer_options": {
+      "maxiter": 200,
+      "learning_rate": 0.01,
+      "tol": 1e-06,
+      "finite_difference_eps": 1e-10
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "trajectory_eval_every": 10
+  }
+}

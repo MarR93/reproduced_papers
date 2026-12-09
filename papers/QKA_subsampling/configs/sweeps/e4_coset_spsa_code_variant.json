@@ -1,0 +1,74 @@
+{
+  "name": "e4_coset_spsa_code_variant",
+  "description": "Paper-vs-code ablation on E4: authors' sampler (stratified_cycled) and per-evaluation sub-kernel switching.",
+  "base_config": "configs/coset_spsa_original.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ansatze": [
+    "HE",
+    "RA"
+  ],
+  "cells": [
+    [
+      32,
+      1
+    ],
+    [
+      32,
+      4
+    ],
+    [
+      32,
+      8
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "overrides": {
+    "training": {
+      "sampler": "stratified_cycled",
+      "switching": "per_evaluation"
+    }
+  },
+  "max_parallel": 8,
+  "threads_per_run": 1
+}

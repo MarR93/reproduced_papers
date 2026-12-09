@@ -1,0 +1,44 @@
+{
+  "description": "MerLin photonic adaptation (Phase 4) of configs/zz_spsa_original.json: same data, optimiser, k/s and evaluation; kernel = trainable MZI mesh + phase-encoding photonic fidelity kernel. ZZ ad hoc (2 qubits, gap 0.2, 96/32), SPSA with App. A settings (maxiter 200). Full kernel by default; sweeps override ansatz, k and s.",
+  "experiment": {
+    "name": "zz_spsa_merlin",
+    "kind": "qka",
+    "paper_reference": "E1: Sec. 3.1.1, Table III, Fig. 2 upper",
+    "validity_label": "MerLin adaptation"
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 200,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "trajectory_eval_every": 10
+  },
+  "kernel": {
+    "backend": "merlin",
+    "ansatz": "mesh",
+    "num_modes": 4,
+    "num_photons": 2,
+    "encoding_layers": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "encoding_scale": 2.0,
+    "mixer_seeds": [
+      1001,
+      1002
+    ],
+    "_comment": "Photonic layout fixed in LOG.md 'Phase 4 Adaptation Plan'. The gate keys inherited from defaults.json (feature_map, num_qubits, ansatz_reps) are unused by the merlin backend."
+  }
+}

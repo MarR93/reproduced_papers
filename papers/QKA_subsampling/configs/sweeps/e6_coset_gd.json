@@ -1,0 +1,72 @@
+{
+  "name": "e6_coset_gd",
+  "description": "Paper grid for E6: HE and RA x full kernel and k in {32,16,8,4} x s in {1,4,8}, 5 seeds.",
+  "base_config": "configs/coset_gd_original.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ansatze": [
+    "HE",
+    "RA"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      32,
+      1
+    ],
+    [
+      32,
+      4
+    ],
+    [
+      32,
+      8
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "max_parallel": 8,
+  "threads_per_run": 1
+}

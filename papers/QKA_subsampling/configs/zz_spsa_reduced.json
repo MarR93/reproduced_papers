@@ -1,0 +1,22 @@
+{
+  "description": "Smoke: ZZ SPSA HE, k=8 s=4, 10 iterations, trajectory evaluation every 5.",
+  "experiment": {
+    "name": "zz_spsa_reduced",
+    "kind": "qka",
+    "paper_reference": "E1 (reduced)",
+    "validity_label": "reduced"
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 10,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": 8,
+    "num_subkernels": 4
+  },
+  "evaluation": {
+    "trajectory_eval_every": 5
+  }
+}

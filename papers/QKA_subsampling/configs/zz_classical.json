@@ -1,0 +1,41 @@
+{
+  "description": "Baseline B5 on ZZ ad hoc (96/32): best classical-kernel SVC on a 20% validation split.",
+  "experiment": {
+    "name": "zz_classical",
+    "kind": "classical_grid",
+    "paper_reference": "added baseline B5",
+    "validity_label": "paper-faithful"
+  },
+  "classical_grid": {
+    "kernels": [
+      "linear",
+      "poly2",
+      "poly3",
+      "rbf"
+    ],
+    "c_values": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "gamma_values": [
+      "scale",
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "validation_fraction": 0.2,
+    "poly_gamma_values": [
+      "scale",
+      0.001,
+      0.01,
+      0.1,
+      1
+    ]
+  }
+}

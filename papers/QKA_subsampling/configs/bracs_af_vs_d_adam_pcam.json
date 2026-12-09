@@ -1,0 +1,38 @@
+{
+  "description": "substitute-data for bracs_af_vs_d (1566/275): PCam ResNet-18 embeddings -> PCA(10), 10-qubit IQP map c=2/n, ADAM (maxiter 400). C selected on a 20% validation split.",
+  "experiment": {
+    "name": "bracs_af_vs_d_adam_pcam",
+    "kind": "qka",
+    "paper_reference": "E7: Sec. 3.2, Tables IX-X, Fig. 3 left (AF vs D)",
+    "validity_label": "substitute-data"
+  },
+  "dataset": {
+    "name": "pcam",
+    "features_path": "QKA_subsampling/pcam_substitute/features/resnet18_imagenet1k_v1.npz",
+    "num_train": 1566,
+    "num_test": 275,
+    "num_components": 10
+  },
+  "kernel": {
+    "feature_map": "iqp",
+    "feature_map_options": {
+      "bandwidth": "2/n"
+    },
+    "num_qubits": 10
+  },
+  "training": {
+    "optimizer": "ADAM",
+    "optimizer_options": {
+      "maxiter": 400,
+      "learning_rate": 0.01,
+      "tol": 1e-06,
+      "finite_difference_eps": 1e-10
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "svc_c": "select",
+    "trajectory_eval_every": 0
+  }
+}

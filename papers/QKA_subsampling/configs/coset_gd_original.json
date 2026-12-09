@@ -1,0 +1,35 @@
+{
+  "description": "Coset LCE (7 qubits, covariant map, 96/32), GD with App. A settings (maxiter 400). Full kernel by default; sweeps override ansatz, k and s.",
+  "experiment": {
+    "name": "coset_gd_original",
+    "kind": "qka",
+    "paper_reference": "E6: App. E Table VIII",
+    "validity_label": "paper-faithful"
+  },
+  "dataset": {
+    "name": "coset",
+    "path": "QKA_subsampling/coset_lce/dataset_graph7.csv",
+    "expected_sha256": "357b4356a558c5b8387e9765a955327fc2786b4d231483f57b7504ca0e3788ba",
+    "num_train": 96,
+    "num_test": 32
+  },
+  "kernel": {
+    "feature_map": "covariant",
+    "feature_map_options": {},
+    "num_qubits": 7
+  },
+  "training": {
+    "optimizer": "GD",
+    "optimizer_options": {
+      "maxiter": 400,
+      "learning_rate": 0.01,
+      "tol": 1e-07,
+      "perturbation": null
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "trajectory_eval_every": 20
+  }
+}

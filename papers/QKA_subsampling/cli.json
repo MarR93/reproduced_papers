@@ -1,0 +1,131 @@
+{
+  "description": "QKA_subsampling: Quantum Kernel Alignment with sub-sampled kernel training (arXiv:2401.02879)",
+  "arguments": [
+    {
+      "flags": [
+        "--optimizer"
+      ],
+      "help": "Kernel-alignment optimizer",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.optimizer"
+      },
+      "choices": [
+        "SPSA",
+        "ADAM",
+        "GD"
+      ]
+    },
+    {
+      "flags": [
+        "--ansatz"
+      ],
+      "help": "Trainable layer prepended to the feature map (HE/RA: gate backend; mesh: merlin backend)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "kernel.ansatz"
+      },
+      "choices": [
+        "HE",
+        "RA",
+        "mesh"
+      ]
+    },
+    {
+      "flags": [
+        "--subkernel-size"
+      ],
+      "help": "Sub-kernel size k (an even integer, or 'full' for k = m)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.subkernel_size"
+      }
+    },
+    {
+      "flags": [
+        "--num-subkernels"
+      ],
+      "help": "Number of sub-kernels s averaged per loss evaluation",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.num_subkernels"
+      }
+    },
+    {
+      "flags": [
+        "--maxiter"
+      ],
+      "help": "Maximum optimizer iterations",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.optimizer_options.maxiter"
+      }
+    },
+    {
+      "flags": [
+        "--sampler"
+      ],
+      "help": "Sub-kernel sampler",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.sampler"
+      },
+      "choices": [
+        "stratified_epoch",
+        "stratified_cycled"
+      ]
+    },
+    {
+      "flags": [
+        "--switching"
+      ],
+      "help": "When sub-kernels change",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.switching"
+      },
+      "choices": [
+        "per_iteration",
+        "per_evaluation"
+      ]
+    },
+    {
+      "flags": [
+        "--trajectory-eval-every"
+      ],
+      "help": "Evaluate test metrics every N recorded iterates (0 = off)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "evaluation.trajectory_eval_every"
+      }
+    },
+    {
+      "flags": [
+        "--train-per-class"
+      ],
+      "help": "ZZ ad hoc training points per class (m = 2x)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.train_per_class"
+      }
+    }
+  ]
+}

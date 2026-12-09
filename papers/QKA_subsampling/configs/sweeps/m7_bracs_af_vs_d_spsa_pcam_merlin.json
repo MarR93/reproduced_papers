@@ -1,0 +1,39 @@
+{
+  "name": "m7_bracs_af_vs_d_spsa_pcam_merlin",
+  "description": "MerLin adaptation of sweep e7_bracs_af_vs_d_spsa_pcam (ansatz mesh replaces HE/RA). substitute-data grid for E7 (bracs_af_vs_d) with SPSA: HE and RA x full kernel and k in {16,8} x s in {1,4}, 5 seeds.",
+  "base_config": "configs/bracs_af_vs_d_spsa_pcam_merlin.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ansatze": [
+    "mesh"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "max_parallel": 4,
+  "threads_per_run": 2
+}

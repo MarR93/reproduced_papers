@@ -1,0 +1,3 @@
+formula,max_abs_difference_to_FidelityKernel
+documented |<s|U(x')^dag U(x)|s>|^2,0.5949743238344146
+implemented |<s|U(x) U(x')^dag|s>|^2,1.5573522965661724e-07

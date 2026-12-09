@@ -1,0 +1,14 @@
+{
+  "name": "b5_bracs_nbu_vs_afd_pcam_classical",
+  "description": "Baseline B5 (best classical-kernel SVC, validation-selected) on bracs_nbu_vs_afd_pcam, 5 seeds.",
+  "base_config": "configs/bracs_nbu_vs_afd_classical.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_parallel": 5,
+  "threads_per_run": 1
+}

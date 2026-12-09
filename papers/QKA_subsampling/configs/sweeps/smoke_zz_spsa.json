@@ -1,0 +1,24 @@
+{
+  "name": "smoke_zz_spsa",
+  "description": "Smoke sweep: ZZ SPSA HE reduced config, full kernel and k=8 s=4, 2 seeds.",
+  "base_config": "configs/zz_spsa_reduced.json",
+  "seeds": [
+    0,
+    1
+  ],
+  "ansatze": [
+    "HE"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "max_parallel": 4,
+  "threads_per_run": 1
+}

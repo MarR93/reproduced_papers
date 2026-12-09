@@ -1,0 +1,13 @@
+{
+  "command": ".venv/bin/python papers/QKA_subsampling/utils/execute_notebook.py",
+  "kernel": "python3 (repository .venv), fresh kernel per execution",
+  "started_utc": "2026-12-09T21:15:16Z",
+  "elapsed_seconds": 63.1,
+  "exit_status": 0,
+  "code_cells": 22,
+  "execution_counts_sequential": true,
+  "error_outputs": 0,
+  "stderr_outputs": 0,
+  "hardware": "arm64 Darwin 27.2.0, CPU only (no CUDA/MPS used)",
+  "python": "3.12.4"
+}

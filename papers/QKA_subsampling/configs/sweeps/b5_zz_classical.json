@@ -1,0 +1,14 @@
+{
+  "name": "b5_zz_classical",
+  "description": "Baseline B5 (best classical-kernel SVC, validation-selected) on zz, 5 seeds.",
+  "base_config": "configs/zz_classical.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_parallel": 5,
+  "threads_per_run": 1
+}

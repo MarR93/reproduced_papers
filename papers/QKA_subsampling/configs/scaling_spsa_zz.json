@@ -1,0 +1,22 @@
+{
+  "description": "C3 scaling substitute: ZZ ad hoc with m = 2*train_per_class (sweep sets 48..768 per class), SPSA maxiter 200, fixed k and s set by the sweep.",
+  "experiment": {
+    "name": "scaling_spsa_zz",
+    "kind": "qka",
+    "paper_reference": "C3 substitute for Tables X/XII (m-scaling)",
+    "validity_label": "synthetic scaling substitute"
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 200,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": 16,
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "trajectory_eval_every": 0
+  }
+}

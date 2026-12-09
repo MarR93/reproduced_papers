@@ -1,0 +1,28 @@
+# QKA_subsampling (arXiv:2401.02879) reproduction dependencies.
+# Install into the repository environment: pip install -r papers/QKA_subsampling/requirements.txt
+numpy
+scipy
+# scikit-learn 1.11 removes SVC(probability=True), used for the paper's ROC AUC convention.
+scikit-learn>=1.9,<1.11
+pandas
+matplotlib
+pytest
+# torch is pinned below 2.13 because merlinquantum 0.4.x requires torch<2.13;
+# torchvision must match the torch minor version (0.27.x <-> torch 2.12.x).
+torch>=2.12,<2.13
+torchvision>=0.27,<0.28
+# Qiskit stack: ad hoc (ZZ) dataset generator, PEGASOS QSVC, and the reference
+# circuits/optimizers that the vectorised simulator and optimizers are tested against.
+qiskit==2.6.1
+qiskit-algorithms==0.4.0
+qiskit-machine-learning==0.9.1
+# PCam (BRACS substitute) is stored as HDF5.
+h5py==3.16.0
+# The shared runtime (runtime_lib/runtime.py) imports merlin and perceval on every run.
+# merlinquantum 0.4.2 (the module reports __version__ 0.4.1); the MerLin results used it.
+merlinquantum==0.4.2
+perceval-quandela
+# Notebook execution (utils/execute_notebook.py).
+nbformat
+nbclient
+ipykernel

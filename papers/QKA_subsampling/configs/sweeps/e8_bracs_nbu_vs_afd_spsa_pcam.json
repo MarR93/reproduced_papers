@@ -1,0 +1,40 @@
+{
+  "name": "e8_bracs_nbu_vs_afd_spsa_pcam",
+  "description": "substitute-data grid for E8 (bracs_nbu_vs_afd) with SPSA: HE and RA x full kernel and k in {16,8} x s in {1,4}, 5 seeds.",
+  "base_config": "configs/bracs_nbu_vs_afd_spsa_pcam.json",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ansatze": [
+    "HE",
+    "RA"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "max_parallel": 4,
+  "threads_per_run": 2
+}

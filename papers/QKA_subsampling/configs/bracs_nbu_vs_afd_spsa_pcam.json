@@ -1,0 +1,37 @@
+{
+  "description": "substitute-data for bracs_nbu_vs_afd (2796/524): PCam ResNet-18 embeddings -> PCA(10), 10-qubit IQP map c=2/n, SPSA (maxiter 400). C selected on a 20% validation split.",
+  "experiment": {
+    "name": "bracs_nbu_vs_afd_spsa_pcam",
+    "kind": "qka",
+    "paper_reference": "E8: Sec. 3.2, Tables XI-XII, Fig. 3 right (NBU vs AFD)",
+    "validity_label": "substitute-data"
+  },
+  "dataset": {
+    "name": "pcam",
+    "features_path": "QKA_subsampling/pcam_substitute/features/resnet18_imagenet1k_v1.npz",
+    "num_train": 2796,
+    "num_test": 524,
+    "num_components": 10
+  },
+  "kernel": {
+    "feature_map": "iqp",
+    "feature_map_options": {
+      "bandwidth": "2/n"
+    },
+    "num_qubits": 10
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 400,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "svc_c": "select",
+    "trajectory_eval_every": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "e7_bracs_af_vs_d_gd_pcam_reduced",
+  "description": "AMBER-tier reduction of e7_bracs_af_vs_d_gd_pcam.json: seeds 0-2 instead of 0-4 (full-kernel run 0.7-1.4 h each); paper hyperparameters unchanged.",
+  "base_config": "configs/bracs_af_vs_d_gd_pcam.json",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ansatze": [
+    "HE",
+    "RA"
+  ],
+  "cells": [
+    [
+      "full",
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "max_parallel": 4,
+  "threads_per_run": 2
+}

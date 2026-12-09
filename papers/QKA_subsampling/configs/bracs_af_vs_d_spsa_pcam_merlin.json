@@ -1,0 +1,68 @@
+{
+  "description": "MerLin photonic adaptation (Phase 4) of configs/bracs_af_vs_d_spsa_pcam.json: same data, optimiser, k/s and evaluation; kernel = trainable MZI mesh + phase-encoding photonic fidelity kernel. substitute-data for bracs_af_vs_d (1566/275): PCam ResNet-18 embeddings -> PCA(10), 10-qubit IQP map c=2/n, SPSA (maxiter 400). C selected on a 20% validation split.",
+  "experiment": {
+    "name": "bracs_af_vs_d_spsa_pcam_merlin",
+    "kind": "qka",
+    "paper_reference": "E7: Sec. 3.2, Tables IX-X, Fig. 3 left (AF vs D)",
+    "validity_label": "MerLin adaptation; substitute-data"
+  },
+  "dataset": {
+    "name": "pcam",
+    "features_path": "QKA_subsampling/pcam_substitute/features/resnet18_imagenet1k_v1.npz",
+    "num_train": 1566,
+    "num_test": 275,
+    "num_components": 10
+  },
+  "kernel": {
+    "backend": "merlin",
+    "ansatz": "mesh",
+    "num_modes": 10,
+    "num_photons": 5,
+    "encoding_layers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    ],
+    "encoding_scale": 0.4,
+    "mixer_seeds": [
+      1001,
+      1002
+    ],
+    "_comment": "Photonic layout fixed in LOG.md 'Phase 4 Adaptation Plan'. The gate keys inherited from defaults.json (feature_map, num_qubits, ansatz_reps) are unused by the merlin backend."
+  },
+  "training": {
+    "optimizer": "SPSA",
+    "optimizer_options": {
+      "maxiter": 400,
+      "learning_rate": 0.01,
+      "perturbation": 0.05
+    },
+    "subkernel_size": "full",
+    "num_subkernels": 1
+  },
+  "evaluation": {
+    "svc_c": "select",
+    "trajectory_eval_every": 0
+  }
+}
